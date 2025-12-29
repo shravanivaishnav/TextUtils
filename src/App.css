@@ -35,4 +35,10 @@
   to {
     transform: rotate(360deg);
   }
+
+}
+
+.btn-group {
+  
+  padding-right: 15px;
 }
